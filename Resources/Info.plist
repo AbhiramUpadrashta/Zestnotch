@@ -13,7 +13,7 @@
     <key>LSMinimumSystemVersion</key>         <string>14.0</string>
     <key>LSUIElement</key>                    <true/>
     <key>LSApplicationCategoryType</key>      <string>public.app-category.utilities</string>
-    <key>NSHumanReadableCopyright</key>       <string>© 2026 Abhiram Upadrashta · Mr Zestaro & Co · MIT License</string>
+    <key>NSHumanReadableCopyright</key>       <string>© 2026 Abhiram Upadrashta · Mr Zestaro &amp; Co · MIT License</string>
     <key>NSCameraUsageDescription</key>       <string>Zestnotch shows a camera mirror in the notch when you open it.</string>
     <key>NSCalendarsFullAccessUsageDescription</key> <string>Zestnotch shows today's events in the notch.</string>
     <key>NSRemindersFullAccessUsageDescription</key> <string>Zestnotch shows your reminders in the notch.</string>
