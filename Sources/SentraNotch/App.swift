@@ -30,6 +30,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var statusItem: NSStatusItem?
 
     func applicationDidFinishLaunching(_ n: Notification) {
+        if SelfRename.fixName("Zestnotch") { return }
         // New Zestnotch colours: move people still on the old default blue accent to lime.
         if UserDefaults.standard.string(forKey: Prefs.accent)?.uppercased() == "#7C9CFF" { UserDefaults.standard.set("#C6F432", forKey: Prefs.accent) }
         Prefs.register()
