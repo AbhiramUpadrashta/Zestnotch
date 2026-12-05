@@ -10,10 +10,10 @@ import ServiceManagement
 import SwiftUI
 
 enum Links {
-    static let website = URL(string: "https://bubbles.foo.ng/Zestnotch/")!
-    static let company = URL(string: "https://bubbles.foo.ng/")!
+    static let website = URL(string: "https://zestaro.foo.ng/Zestnotch/")!
+    static let company = URL(string: "https://zestaro.foo.ng/")!
     static let repo = URL(string: "https://github.com/AbhiramUpadrashta/Zestnotch")!
-    static let mail = URL(string: "mailto:abhi@bubbles.foo.ng?subject=Sentra%20Notch")!
+    static let mail = URL(string: "mailto:abhi@zestaro.foo.ng?subject=Sentra%20Notch")!
 }
 
 @main
