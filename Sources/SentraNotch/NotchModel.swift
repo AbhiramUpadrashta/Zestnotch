@@ -1,7 +1,7 @@
 //
-//  NotchModel.swift — Sentra Notch
+//  NotchModel.swift — Zestnotch
 //  The single source of truth for what the notch is showing.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI

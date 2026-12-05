@@ -1,4 +1,4 @@
-name: Build & Release Sentra Notch
+name: Build & Release Zestnotch
 on:
   push:
     branches: [main]
@@ -18,9 +18,10 @@ jobs:
           bash build.sh 2>&1 | tee build.log || { grep -E "error:" build.log | sed 's#.*/Sources/SentraNotch/##' | sort -u | head -45 | while IFS= read -r l; do echo "::error::$l"; done; exit 1; }
       - name: Package
         run: |
-          cd build && ditto -c -k --sequesterRsrc --keepParent "Sentra Notch.app" SentraNotch.zip
-          hdiutil create -volname "Sentra Notch" -srcfolder "Sentra Notch.app" -ov -format UDZO SentraNotch.dmg >/dev/null
-          shasum -a 256 SentraNotch.zip > SentraNotch.zip.sha256
+          cd build && ditto -c -k --sequesterRsrc --keepParent "Zestnotch.app" Zestnotch.zip
+          hdiutil create -volname "Zestnotch" -srcfolder "Zestnotch.app" -ov -format UDZO Zestnotch.dmg >/dev/null
+          shasum -a 256 Zestnotch.zip > Zestnotch.zip.sha256
+          cp Zestnotch.zip SentraNotch.zip   # Sentra Notch 1.x updaters look for this name
       - name: Should release?
         id: rel
         env: { GH_TOKEN: "${{ github.token }}" }
@@ -37,17 +38,18 @@ jobs:
           import base64, os
           from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
           k = Ed25519PrivateKey.from_private_bytes(base64.b64decode(os.environ["KEY"]))
-          d = open("build/SentraNotch.zip", "rb").read()
-          open("build/SentraNotch.zip.sig", "w").write(base64.b64encode(k.sign(d)).decode() + "\n")
+          d = open("build/Zestnotch.zip", "rb").read()
+          sig = base64.b64encode(k.sign(d)).decode() + "\n"
+          open("build/Zestnotch.zip.sig", "w").write(sig); open("build/SentraNotch.zip.sig", "w").write(sig)
           PY
       - name: Publish release
         if: steps.rel.outputs.go == 'true'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           V=${{ steps.rel.outputs.version }}
-          gh release create "v$V" build/SentraNotch.zip build/SentraNotch.zip.sig build/SentraNotch.zip.sha256 build/SentraNotch.dmg \
-            --title "Sentra Notch $V" --latest --notes "Sentra Notch $V — your notch, now intelligent. By Bubbles Aro.
+          gh release create "v$V" build/Zestnotch.zip build/Zestnotch.zip.sig build/Zestnotch.zip.sha256 build/Zestnotch.dmg build/SentraNotch.zip build/SentraNotch.zip.sig \
+            --title "Zestnotch $V" --latest --notes "Zestnotch $V — your notch, now intelligent. By Mr Zestaro & Co.
 
-          **Install:** download SentraNotch.dmg, drag Sentra Notch to Applications, then right-click → Open the first time.
+          **Install:** download Zestnotch.dmg, drag Zestnotch to Applications, then right-click → Open the first time.
 
-          Website: https://bubbles.foo.ng/SentraNotch/"
+          Website: https://bubbles.foo.ng/Zestnotch/"

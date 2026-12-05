@@ -1,8 +1,8 @@
 //
-//  Music.swift — Sentra Notch
+//  Music.swift — Zestnotch
 //  Now playing for every app (via MediaRemote adapter), with Apple Music / Spotify AppleScript fallbacks,
 //  playback control, artwork colour and optional synced lyrics.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit

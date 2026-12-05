@@ -1,8 +1,8 @@
 //
-//  SystemHUD.swift — Sentra Notch
+//  SystemHUD.swift — Zestnotch
 //  Volume, mute, display brightness and keyboard backlight: watches every change and shows it in the notch.
 //  Optionally replaces the macOS on-screen HUD by handling the media keys itself (needs Accessibility).
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit

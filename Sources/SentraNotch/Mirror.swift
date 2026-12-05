@@ -1,7 +1,7 @@
 //
-//  Mirror.swift — Sentra Notch
+//  Mirror.swift — Zestnotch
 //  A quick camera mirror in the open notch.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AVFoundation

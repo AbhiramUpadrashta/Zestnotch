@@ -1,7 +1,7 @@
 //
-//  Prefs.swift — Sentra Notch
+//  Prefs.swift — Zestnotch
 //  Every user setting lives here, with its default. Views read them through @AppStorage(Prefs.x).
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI
@@ -103,7 +103,7 @@ enum Prefs {
         extendHoverArea: false, haptics: true, heightMode: "notch", customHeight: 32.0, nonNotchHeight: 30.0,
         hideInFullscreen: "unlessPlaying", hideFromRecording: false, settingsInNotch: true, optionClickAction: "settings",
         gestures: true, closeGesture: true, gestureSensitivity: 0.5, helloAnimation: true, autoCheckUpdates: true,
-        theme: "midnight", accent: "#7C9CFF", shadow: true, glow: true, cornerScaling: true, idleFace: true,
+        theme: "midnight", accent: "#C6F432", shadow: true, glow: true, cornerScaling: true, idleFace: true,
         tileLabels: false, showMirror: true, mirrorCircle: false, showCalendar: true,
         mediaSource: "auto", waveStyle: "bars", colorfulWaves: true, dancer: "both", chargingAnimation: true, chargingLive: true, tintPlayer: true, sliderColor: "album",
         sneakPeek: true, sneakPeekStyle: "standard", sneakPeekSeconds: 3.5, showShuffleRepeat: true, lyrics: false, lyricsClosed: true,

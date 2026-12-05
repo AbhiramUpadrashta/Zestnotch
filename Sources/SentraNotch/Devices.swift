@@ -1,8 +1,8 @@
 //
-//  Devices.swift — Sentra Notch
+//  Devices.swift — Zestnotch
 //  NEW in Sentra: Bluetooth pairing live activity (mouse, keyboard, trackpad, AirPods, headphones,
 //  speakers, game controllers…) with battery levels. Also Mac power events and download activity.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit

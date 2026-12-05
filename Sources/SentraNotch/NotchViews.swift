@@ -1,7 +1,7 @@
 //
-//  NotchViews.swift — Sentra Notch
+//  NotchViews.swift — Zestnotch
 //  Everything drawn inside the notch: closed live activities and the open notch.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI
@@ -400,9 +400,9 @@ struct HelloPeek: View {
     var body: some View {
         VStack {
             Spacer(minLength: closed.height - 4)
-            Text("Sentra Notch")
+            Text("Zestnotch")
                 .font(.system(size: 13, weight: .bold, design: .rounded))
-                .foregroundStyle(LinearGradient(colors: [Color(hex: "#7C9CFF")!, Color(hex: "#FF8FB1")!, Color(hex: "#5FD9B6")!], startPoint: .leading, endPoint: .trailing))
+                .foregroundStyle(LinearGradient(colors: [Color(hex: "#C6F432")!, Color(hex: "#FFE14D")!, Color(hex: "#3DDC84")!], startPoint: .leading, endPoint: .trailing))
                 .opacity(show ? 1 : 0).scaleEffect(show ? 1 : 0.8).blur(radius: show ? 0 : 6)
                 .padding(.bottom, 5)
         }

@@ -1,7 +1,7 @@
 //
-//  Extras.swift — Sentra Notch
+//  Extras.swift — Zestnotch
 //  Live charging animation, wellbeing reminders and the album-art morph between closed and open notch.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI

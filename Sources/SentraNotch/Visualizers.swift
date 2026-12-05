@@ -1,7 +1,7 @@
 //
-//  Visualizers.swift — Sentra Notch
+//  Visualizers.swift — Zestnotch
 //  Music animations (spectrum bars, waves, pulse, dancers) and the charging animation.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI

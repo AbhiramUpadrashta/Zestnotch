@@ -1,10 +1,10 @@
 #!/bin/bash
-# Builds Sentra Notch.app (universal) with the Swift command line tools — no Xcode project needed.
-#   bash build.sh            → build/Sentra Notch.app
+# Builds Zestnotch.app (universal) with the Swift command line tools — no Xcode project needed.
+#   bash build.sh            → build/Zestnotch.app
 # MediaRemoteAdapter (BSD-3-Clause, github.com/ungive/mediaremote-adapter) is built and bundled when cmake is available.
 set -euo pipefail
 cd "$(dirname "$0")"
-APP="build/Sentra Notch.app"
+APP="build/Zestnotch.app"
 rm -rf build && mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 FW="-framework AppKit -framework SwiftUI -framework IOKit -framework IOBluetooth -framework CoreAudio -framework AudioToolbox -framework AVFoundation -framework EventKit -framework Carbon -framework ServiceManagement -framework CryptoKit -framework QuickLookThumbnailing -framework Quartz"
 for arch in arm64 x86_64; do

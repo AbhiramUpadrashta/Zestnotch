@@ -1,8 +1,8 @@
 //
-//  Notifications.swift — Sentra Notch
+//  Notifications.swift — Zestnotch
 //  Shows incoming notifications and alarms (Clock, Calendar, Messages, Mail…) in the notch.
 //  Reads the banner text that macOS shows, through the Accessibility API (needs Accessibility permission).
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit

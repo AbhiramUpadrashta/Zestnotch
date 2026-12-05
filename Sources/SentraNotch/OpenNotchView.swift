@@ -1,7 +1,7 @@
 //
-//  OpenNotchView.swift — Sentra Notch
+//  OpenNotchView.swift — Zestnotch
 //  The expanded notch: header with tabs, then music player, calendar and mirror — or the shelf.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI

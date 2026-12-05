@@ -1,7 +1,7 @@
 //
-//  Shelf.swift — Sentra Notch
+//  Shelf.swift — Zestnotch
 //  Drop files, images, links or text on the notch; drag them out again, Quick Look, AirDrop or share.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit
@@ -43,7 +43,7 @@ final class ShelfModel: ObservableObject {
     func add(url: URL) {
         var u = url
         if Prefs.bool(Prefs.copyOnDrag), u.isFileURL {
-            let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Sentra Notch/Shelf", isDirectory: true)
+            let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Zestnotch/Shelf", isDirectory: true)
             try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
             let dest = dir.appendingPathComponent(u.lastPathComponent)
             try? FileManager.default.removeItem(at: dest)

@@ -1,7 +1,7 @@
 //
-//  NotchWindow.swift — Sentra Notch
+//  NotchWindow.swift — Zestnotch
 //  The transparent panel that sits over the notch, plus mouse/hover/gesture/drag/fullscreen handling.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit

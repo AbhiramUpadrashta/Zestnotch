@@ -1,7 +1,7 @@
 //
-//  App.swift — Sentra Notch
+//  App.swift — Zestnotch
 //  App start-up, menu bar item, global shortcuts, launch at login and onboarding.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import AppKit
@@ -10,9 +10,9 @@ import ServiceManagement
 import SwiftUI
 
 enum Links {
-    static let website = URL(string: "https://bubbles.foo.ng/SentraNotch/")!
+    static let website = URL(string: "https://bubbles.foo.ng/Zestnotch/")!
     static let company = URL(string: "https://bubbles.foo.ng/")!
-    static let repo = URL(string: "https://github.com/AbhiramUpadrashta/SentraNotch")!
+    static let repo = URL(string: "https://github.com/AbhiramUpadrashta/Zestnotch")!
     static let mail = URL(string: "mailto:abhi@bubbles.foo.ng?subject=Sentra%20Notch")!
 }
 
@@ -30,6 +30,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var statusItem: NSStatusItem?
 
     func applicationDidFinishLaunching(_ n: Notification) {
+        // New Zestnotch colours: move people still on the old default blue accent to lime.
+        if UserDefaults.standard.string(forKey: Prefs.accent)?.uppercased() == "#7C9CFF" { UserDefaults.standard.set("#C6F432", forKey: Prefs.accent) }
         Prefs.register()
         if Installer.moveToApplicationsIfNeeded() { return }
         NotchController.shared.start()
@@ -69,13 +71,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let want = Prefs.bool(Prefs.showMenuBarIcon)
         if want, statusItem == nil {
             let s = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-            s.button?.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "Sentra Notch")
+            s.button?.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "Zestnotch")
             let m = NSMenu()
             m.addItem(withTitle: "Open Notch", action: #selector(toggleNotch), keyEquivalent: "").target = self
             m.addItem(withTitle: "Settings…", action: #selector(openSettings), keyEquivalent: ",").target = self
             m.addItem(withTitle: "Check for Updates…", action: #selector(checkUpdates), keyEquivalent: "").target = self
             m.addItem(.separator())
-            m.addItem(withTitle: "Restart Sentra Notch", action: #selector(restart), keyEquivalent: "").target = self
+            m.addItem(withTitle: "Restart Zestnotch", action: #selector(restart), keyEquivalent: "").target = self
             m.addItem(withTitle: "Quit", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
             s.menu = m
             statusItem = s
@@ -162,7 +164,7 @@ struct OnboardingView: View {
     var body: some View {
         VStack(spacing: 18) {
             AppIconView().frame(width: 92, height: 92).scaleEffect(appear ? 1 : 0.6).opacity(appear ? 1 : 0)
-            Text("Welcome to Sentra Notch").font(.system(size: 26, weight: .bold, design: .rounded))
+            Text("Welcome to Zestnotch").font(.system(size: 26, weight: .bold, design: .rounded))
             Text("Your notch, now intelligent. Hover over it to open. A few optional permissions unlock more:")
                 .multilineTextAlignment(.center).foregroundStyle(.secondary).frame(maxWidth: 400)
             VStack(spacing: 10) {

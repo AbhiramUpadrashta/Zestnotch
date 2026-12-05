@@ -1,7 +1,7 @@
 //
-//  Calendar.swift — Sentra Notch
+//  Calendar.swift — Zestnotch
 //  Today's events and reminders (EventKit), with a week strip to look at other days.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import EventKit

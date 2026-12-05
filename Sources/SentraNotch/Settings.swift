@@ -1,7 +1,7 @@
 //
-//  Settings.swift — Sentra Notch
+//  Settings.swift — Zestnotch
 //  The settings window.
-//  Copyright © 2026 Abhiram Upadrashta (Bubbles Aro). MIT License.
+//  Copyright © 2026 Abhiram Upadrashta (Mr Zestaro & Co). MIT License.
 //
 
 import SwiftUI
@@ -13,7 +13,7 @@ enum SettingsWindow {
         if window == nil {
             let w = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 720, height: 560),
                              styleMask: [.titled, .closable, .miniaturizable, .fullSizeContentView], backing: .buffered, defer: false)
-            w.title = "Sentra Notch Settings"
+            w.title = "Zestnotch Settings"
             w.titlebarAppearsTransparent = true
             w.isReleasedWhenClosed = false
             w.contentView = NSHostingView(rootView: SettingsView())
@@ -106,9 +106,9 @@ struct GeneralPage: View {
             Toggle("Play the hello animation on start", isOn: $hello)
             Toggle("Haptic feedback", isOn: $haptics)
             HStack {
-                Button("Restart Sentra Notch") { (NSApp.delegate as? AppDelegate)?.restart() }
+                Button("Restart Zestnotch") { (NSApp.delegate as? AppDelegate)?.restart() }
                 Spacer()
-                Button("Quit Sentra Notch", role: .destructive) { NSApp.terminate(nil) }.keyboardShortcut("q")
+                Button("Quit Zestnotch", role: .destructive) { NSApp.terminate(nil) }.keyboardShortcut("q")
             }
         }
         Section("Displays") {
@@ -143,7 +143,7 @@ struct GeneralPage: View {
 
 struct AppearancePage: View {
     @AppStorage(Prefs.theme) var theme = "midnight"
-    @AppStorage(Prefs.accent) var accent = "#7C9CFF"
+    @AppStorage(Prefs.accent) var accent = "#C6F432"
     @AppStorage(Prefs.shadow) var shadow = true
     @AppStorage(Prefs.glow) var glow = true
     @AppStorage(Prefs.cornerScaling) var corners = true
@@ -151,7 +151,7 @@ struct AppearancePage: View {
     @AppStorage(Prefs.settingsInNotch) var gear = true
     @AppStorage(Prefs.showMirror) var mirror = true
     @AppStorage(Prefs.mirrorCircle) var circle = false
-    let swatches = ["#7C9CFF", "#FF8FB1", "#5FD9B6", "#FFB36B", "#A78BFA", "#F5F5F7"]
+    let swatches = ["#C6F432", "#FFE14D", "#3DDC84", "#FFC93C", "#9BE15D", "#F5F5F7"]
 
     var body: some View {
         Section("Theme") {
@@ -374,16 +374,16 @@ struct AboutPage: View {
             HStack(spacing: 16) {
                 AppIconView().frame(width: 72, height: 72)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Sentra Notch").font(.title2.bold())
+                    Text("Zestnotch").font(.title2.bold())
                     Text("Version \(Updater.shared.currentVersion)").foregroundStyle(.secondary)
-                    Text("Powered by Bubbles Aro").font(.caption).foregroundStyle(.secondary)
+                    Text("Powered by Mr Zestaro & Co").font(.caption).foregroundStyle(.secondary)
                 }
             }
         }
         Section("Updates") {
             Button("Check for Updates…") { Updater.shared.check(userInitiated: true) }
             Toggle("Check automatically every day", isOn: $auto)
-            Button("Quit Sentra Notch", role: .destructive) { NSApp.terminate(nil) }
+            Button("Quit Zestnotch", role: .destructive) { NSApp.terminate(nil) }
             Text("Updates are signed and verified before they install.").font(.caption).foregroundStyle(.secondary)
         }
         Section {
